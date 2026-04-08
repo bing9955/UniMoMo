@@ -20,6 +20,7 @@ This is the official repository for our paper [UniMoMo: Unified Generative Model
   - [Training](#training)
   - [Inference](#inference)
   - [Evaluation](#evaluation)
+- [Documentation](#books-documentation)
 - [Contact](#bulb-contact)
 - [Reference](#reference)
 
@@ -259,6 +260,10 @@ python -m scripts.metrics.peptide --results ./results/ab/results.jsonl --antibod
 conda activate cbgbench # use its own environment
 bash scripts/metrics/mol.sh ./results/mol/candidates
 ```
+
+## :books: Documentation
+
+- [小分子生成（Molecule Generation）](./docs/molecule_generation.md)：系统介绍 UniMoMo 在小分子生成上的整体定位、模块结构、模型架构（IterVAE + LDM 两阶段流水线）、训练与推理流程，以及以蛋白口袋为条件的生成机制。
 
 ## :bulb: Contact
 
