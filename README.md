@@ -20,6 +20,7 @@ This is the official repository for our paper [UniMoMo: Unified Generative Model
   - [Training](#training)
   - [Inference](#inference)
   - [Evaluation](#evaluation)
+- [Advanced Training Guides](#books-advanced-training-guides)
 - [Contact](#bulb-contact)
 - [Reference](#reference)
 
@@ -259,6 +260,14 @@ python -m scripts.metrics.peptide --results ./results/ab/results.jsonl --antibod
 conda activate cbgbench # use its own environment
 bash scripts/metrics/mol.sh ./results/mol/candidates
 ```
+
+## :books: Advanced Training Guides
+
+The following documents (in Simplified Chinese) describe extended training strategies for researchers who wish to go beyond the default training pipeline:
+
+| 文档 | 说明 |
+|---|---|
+| [多任务训练 + 对比学习](docs/multi_task_contrastive_training.md) | 如何在现有 UniMoMo backbone 上同时优化生成任务、性质预测任务和对比学习任务，包含设计思路、损失组合方式、正负样本构造建议及示例配置文件 |
 
 ## :bulb: Contact
 
